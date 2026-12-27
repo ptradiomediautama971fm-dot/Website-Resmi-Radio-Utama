@@ -216,6 +216,18 @@ body{padding-bottom:150px}
 .isle.open div{display:flex}
 .isle div button{border:0;border-radius:99px;background:#ffe21a;color:#0e1b3d;font:600 .85rem "Plus Jakarta Sans",system-ui,sans-serif;padding:8px 16px;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.isle{transition:none}}
+body{padding-bottom:var(--dock,200px)}
+.totop{bottom:calc(var(--dock,200px) + 12px)}
+.dock .pill b{display:block;font-size:.98rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dock .ptxt{flex:1}
+@media (max-width:480px){
+.pill[data-open="1"] .eq{display:none}
+.pill[data-open="1"] .eq+.vol{margin-left:auto}
+.dock .vol input{width:56px}
+.tools{gap:5px}
+.tools>span:first-child{display:none}
+.tools button,.tools a{font-size:.76rem;padding:6px 9px}
+}
 </style>
 </head>
 <body>
@@ -322,8 +334,8 @@ body{padding-bottom:150px}
 <label class="vol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg><input id="pvol" type="range" min="0" max="1" step="0.05" value="0.8" aria-label="Volume"></label>
 </div>
 <div class="tools"><span>Sleep timer:</span>
-<button type="button" data-min="15" aria-pressed="false">15 mnt</button><button type="button" data-min="30" aria-pressed="false">30 mnt</button><button type="button" data-min="60" aria-pressed="false">60 mnt</button>
-<a id="share" href="https://wa.me/" target="_blank" rel="noopener">Bagikan ke WhatsApp</a><span id="sleft" role="status"></span></div>
+<button type="button" data-min="15" aria-pressed="false">⏱ 15 mnt</button><button type="button" data-min="30" aria-pressed="false">30 mnt</button><button type="button" data-min="60" aria-pressed="false">60 mnt</button>
+<a id="share" href="https://wa.me/" target="_blank" rel="noopener">Bagikan WA</a><span id="sleft" role="status"></span></div>
 </div>
 <script>
 (function(){
@@ -418,6 +430,14 @@ try{
 navigator.mediaSession.setActionHandler("play",function(){if(a.paused)pb.click()});
 navigator.mediaSession.setActionHandler("pause",function(){if(!a.paused)pb.click()});
 }catch(err){}
+})();
+</script>
+<script>
+(function(){
+var d=document.querySelector(".dock");
+function ukur(){document.documentElement.style.setProperty("--dock",d.offsetHeight+"px")}
+ukur();window.addEventListener("resize",ukur);
+if(window.ResizeObserver)new ResizeObserver(ukur).observe(d);
 })();
 </script>
 </body>
