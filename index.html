@@ -4,23 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Radio Utama 97.1 FM Bangkinang</title>
+<link rel="icon" type="image/jpeg" href="/logo.jpg">
+<link rel="apple-touch-icon" href="/logo.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Radio Utama 97.1 FM","url":"https://radioutamafm.vercel.app/"}
+</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Radio Utama 97.1 FM Bangkinang">
+<meta property="og:description" content="Dengarkan siaran langsung Radio Utama 97.1 FM, lihat jadwal program, dan request lagu.">
+<meta property="og:url" content="https://radioutamafm.vercel.app/">
+<meta property="og:image" content="https://radioutamafm.vercel.app/logo.jpg">
 <meta name="claude:search" content="Situs resmi Radio Utama 97.1 FM, stasiun radio swasta di Bangkinang, Kabupaten Kampar, Riau. Pengunjung bisa mendengarkan siaran langsung online, melihat jadwal program harian, dan menghubungi studio lewat WhatsApp, telepon, email, atau media sosial. Tampilan biru dan merah mengikuti logo stasiun. Juga dikenal sebagai radio streaming Kampar.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/jpeg" href="/logo.jpg">
-  <link rel="apple-touch-icon" href="/logo.jpg">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "Radio Utama 97.1 FM",
-    "url": "https://radioutamafm.vercel.app/"
-  }
-  </script>
-
-<style> 
+<style>
 :root{--bg:#f4f7fd;--surface:#fff;--ink:#0e1b3d;--muted:#4b5a7d;--blue:#123a9c;--navy:#0a1f5c;--red:#d8262b;--yellow:#ffe21a;--line:#d5deef;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#081233;--surface:#0f1d4a;--ink:#eef2ff;--muted:#a9b7dc;--line:#24357a;--blue:#7fa2ff}}
@@ -137,7 +135,7 @@ footer{background:var(--navy)}
 .ttd{margin-top:20px;color:var(--muted)}
 .ttd b{display:block;color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font-size:1.25rem}
 footer.site{border-radius:48px 48px 0 0;margin-top:20px;padding:52px 0 22px;color:#c4d1f7;text-align:left;font-size:1rem}
-.fgrid{display:grid;grid-template-columns:1.3fr .8fr 1.4fr 1.2fr;gap:32px}
+.fgrid{display:grid;grid-template-columns:1.3fr 1.4fr 1.2fr;gap:32px}
 footer.site h3{color:#fff;font-size:1.2rem;margin-bottom:12px}
 footer.site .links{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px;overflow-wrap:anywhere}
 footer.site a:not(.btn){color:#fff}
@@ -161,22 +159,70 @@ header.top nav.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-
 .perr a{color:var(--yellow)}
 @media (max-width:480px){.pill{padding-right:14px;gap:10px}.pill b{font-size:1rem}.vol input{width:60px}}
 .foto img{position:absolute;left:0;bottom:0;width:100%;height:auto;object-fit:initial}
-.iklan{padding-top:24px}
-.adcard{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;background:linear-gradient(150deg,#123a9c,#0a1f5c);color:#fff;border-radius:28px;padding:28px;border:3px solid var(--yellow)}
-.adcard svg{width:100%;height:auto;border-radius:18px;display:block}
-.adcard h2{color:#fff}
-.adcard h2::after{background:var(--yellow)}
-.adcard p{color:#dbe5ff;margin:0 0 12px}
-.adnums{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.adnums .btn{margin:0}
-@media (max-width:860px){.adcard{grid-template-columns:1fr;padding:20px}}
+.onair{max-width:460px;margin:24px auto 0;padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25)}
+.onair small{display:block;color:var(--yellow);font-weight:600}
+.onair b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:1.25rem}
+.onair span{font-size:.9rem;color:#dbe5ff}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--navy);color:#fff;border-top:3px solid var(--yellow);padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px))}
+.dock .pill{margin:0 auto;padding:4px 10px 4px 4px;box-shadow:none}
+.dock .pill button{width:46px;height:46px}
+.tools{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin-top:8px;font-size:.82rem}
+.tools button,.tools a{font:600 .82rem "Plus Jakarta Sans",system-ui,sans-serif;color:#fff;background:transparent;border:1px solid rgba(255,255,255,.4);border-radius:99px;padding:6px 11px;text-decoration:none;cursor:pointer}
+.tools button[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow);color:#0e1b3d}
+.tools a{background:#128c4a;border-color:#128c4a}
+#sleft{width:100%;text-align:center;color:var(--yellow)}
+#sleft:empty{display:none}
+body{padding-bottom:150px}
+.totop{bottom:calc(150px + env(safe-area-inset-bottom,0px))}
+.req form{display:grid;gap:12px;max-width:560px;margin-top:20px}
+.req label{display:grid;gap:4px;font-weight:600}
+.req input,.req textarea{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:11px 14px}
+.req button{justify-self:start;border:0;cursor:pointer;font:600 1rem "Plus Jakarta Sans",system-ui,sans-serif}
+.map{margin-top:32px}
+.map iframe{display:block;width:100%;height:300px;border:0;border-radius:20px;margin-bottom:10px}
+.onair .jam{display:block;margin:2px 0 6px;font:800 2rem/1.2 "Bricolage Grotesque",sans-serif;font-variant-numeric:tabular-nums;color:#fff}
+.sched li.now[data-off] strong::after{content:none}
+.herologo{animation:gel 3.6s ease-out infinite}
+@keyframes gel{0%{box-shadow:0 16px 40px rgba(3,10,40,.5),0 0 0 0 rgba(255,255,255,.3)}70%,100%{box-shadow:0 16px 40px rgba(3,10,40,.5),0 0 0 34px rgba(255,255,255,0)}}
+.onair small::before{content:"";display:inline-block;width:9px;height:9px;margin-right:8px;border-radius:50%;background:#ff4a4f;animation:denyut 1.6s ease-in-out infinite}
+.onair.off small::before{background:#8b97b8;animation:none}
+@keyframes denyut{50%{opacity:.25}}
+.pill .eq{display:none;margin-left:auto}
+.pill[data-open="1"] .eq{display:inline-flex}
+.pill[data-open="1"] .eq+.vol{margin-left:4px}
+@media (max-width:360px){.pill[data-open="1"] .eq{display:none}.pill[data-open="1"] .eq+.vol{margin-left:auto}}
+@media (prefers-reduced-motion:reduce){.herologo,.onair small::before{animation:none}}
+.pill[data-open="1"] button{animation:cincin 1.8s ease-out infinite}
+@keyframes cincin{0%{box-shadow:0 0 0 0 rgba(255,226,26,.8)}100%{box-shadow:0 0 0 10px rgba(255,226,26,0)}}
+.sched li.now:not([data-off]){animation:nyala 2.4s ease-in-out infinite}
+@keyframes nyala{50%{box-shadow:0 0 0 3px rgba(216,38,43,.35),0 10px 30px rgba(216,38,43,.45)}}
+@media (prefers-reduced-motion:reduce){.pill[data-open="1"] button,.sched li.now:not([data-off]){animation:none}}
+@media (prefers-reduced-motion:no-preference){
+.herologo{animation:putar .9s cubic-bezier(.2,.8,.2,1) backwards,gel 3.6s ease-out 1s infinite}
+@keyframes putar{from{opacity:0;transform:scale(.6) rotate(-120deg)}}
+.hero .kicker,.hero h1,.hero p.lead,.onair{animation:naik .6s ease-out backwards}
+.hero .kicker{animation-delay:.35s}.hero h1{animation-delay:.45s}.hero p.lead{animation-delay:.6s}.onair{animation-delay:.75s}
+@keyframes naik{from{opacity:0;transform:translateY(14px)}}
+.dock{animation:dok .5s ease-out .9s backwards}
+@keyframes dok{from{transform:translateY(100%)}}
+}
+.isle{position:fixed;left:50%;top:calc(8px + env(safe-area-inset-top,0px));z-index:50;width:210px;max-width:calc(100vw - 24px);background:#000;color:#fff;border-radius:24px;overflow:hidden;transform:translate(-50%,-160%);visibility:hidden;transition:transform .45s cubic-bezier(.3,1.3,.5,1),width .35s,visibility .45s;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.isle.show{transform:translate(-50%,0);visibility:visible}
+.isle.open{width:340px}
+.isle>button{display:flex;align-items:center;gap:8px;width:100%;min-height:40px;padding:6px 14px;background:none;border:0;color:inherit;font:600 .85rem "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer}
+.isle>button::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:#ff4a4f}
+.isle #isname{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.isle div{display:none;justify-content:space-between;align-items:center;gap:10px;padding:4px 16px 14px;font-size:.85rem}
+.isle.open div{display:flex}
+.isle div button{border:0;border-radius:99px;background:#ffe21a;color:#0e1b3d;font:600 .85rem "Plus Jakarta Sans",system-ui,sans-serif;padding:8px 16px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.isle{transition:none}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
 <img src="data:image/jpeg;base64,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" alt="Logo Radio Utama 97.1 FM"><b>Radio Utama 97.1 FM</b>
 <button class="menubtn" id="menubtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
-<nav id="nav"><a href="#siaran">Siaran</a><a href="#sambutan">Sambutan</a><a href="#tentang">Tentang</a><a href="#jadwal">Jadwal</a><a href="#iklan">Iklan</a><a href="#kontak">Kontak</a></nav>
+<nav id="nav"><a href="#siaran">Siaran</a><a href="#sambutan">Sambutan</a><a href="#tentang">Tentang</a><a href="#jadwal">Jadwal</a><a href="#request">Request</a><a href="#iklan">Iklan</a><a href="#kontak">Kontak</a></nav>
 </div></header>
 
 <div class="hero" id="siaran"><div class="wrap">
@@ -184,11 +230,7 @@ header.top nav.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-
 <p class="kicker">Website resmi</p>
 <h1>Radio Utama 97.1 FM</h1>
 <p class="lead">Suara informasi, hiburan, dan kebanggaan masyarakat Kampar. Dengarkan siaran langsung kami di mana saja, atau di frekuensi 97.1 FM untuk wilayah Kabupaten Kampar dan sekitarnya.</p>
-<div class="pill" data-open="0">
-<button id="pbtn" type="button" aria-label="Putar radio"><svg class="ic-p" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="ic-x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button>
-<div class="ptxt"><small id="pstat">Live streaming</small><b>Radio Online 97.1 FM</b></div>
-<label class="vol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg><input id="pvol" type="range" min="0" max="1" step="0.05" value="0.8" aria-label="Volume"></label>
-</div>
+<div class="onair" aria-live="polite"><small id="oalabel">Sedang mengudara (On Air Now)</small><span class="jam" id="jam">--.--.-- WIB</span><b id="oaname">Memuat jadwal…</b><span id="oatime"></span></div>
 <p class="note perr" id="perr" hidden>Siaran belum bisa diputar di halaman ini. <a href="https://fastcast4u.com/player/radioutama/" target="_blank" rel="noopener">Buka pemutar cadangan</a></p>
 <audio id="aud" preload="none"></audio>
 </div></div>
@@ -202,7 +244,7 @@ header.top nav.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-
 <p>Puji syukur kami panjatkan kepada Allah SWT atas hadirnya website resmi Radio Utama 97.1 FM. Melalui website ini, masyarakat dapat mendengarkan siaran kami di mana saja dan kapan saja.</p>
 <p>Kami berkomitmen menyajikan informasi daerah yang terpercaya, dakwah, dan hiburan yang bermanfaat bagi masyarakat Kabupaten Kampar dan sekitarnya. Terima kasih kepada seluruh pendengar setia, mitra, dan pemerintah daerah atas dukungan yang diberikan.</p>
 <p>Wassalamu’alaikum wr.wb.</p>
-<div class="ttd"><b id="dirname">Hanafi, Akm</b>Pimpinan Radio Utama 97.1 FM</div>
+<div class="ttd"><b id="dirname">Hanafi, Akm — Pimpinan</b>Radio Utama 97.1 FM</div>
 </div>
 </div></section>
 
@@ -215,47 +257,94 @@ header.top nav.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-
 <section id="jadwal" style="padding-top:0"><div class="wrap">
 <h2>Jadwal Siaran Harian (WIB)</h2>
 <ul class="sched" id="sched">
+<li data-s="0" data-e="360" data-off="1"><time>00.00 – 06.00</time><div><strong>Off Air</strong><span>Siaran kembali pukul 06.00 WIB.</span></div></li>
 <li data-s="360" data-e="420"><time>06.00 – 07.00</time><div><strong>Tausiyah Pagi</strong><span>Siraman rohani dan lantunan ayat suci Al-Qur’an untuk mengawali hari.</span></div></li>
 <li data-s="420" data-e="570"><time>07.00 – 09.30</time><div><strong>Sapa Pagi Utama</strong><span>Berita pagi, cuaca, dan lagu penyemangat aktivitas.</span></div></li>
 <li data-s="570" data-e="720"><time>09.30 – 12.00</time><div><strong>Request Lagu Dangdut</strong><span>Interaksi langsung bersama penyiar dan lagu pilihan pendengar.</span></div></li>
 <li data-s="720" data-e="780"><time>12.00 – 13.00</time><div><strong>Istirahat Siang &amp; Tembang Kenangan</strong><span>Lagu-lagu kenangan sepanjang masa menemani waktu istirahat Anda.</span></div></li>
-<li data-s="780" data-e="900"><time>13.00 – 15.00</time><div><strong>Request KBR (Kawasan Bebas Request)</strong><span>Waktunya bebas request. Pendengar boleh meminta lagu apa saja untuk diputar bersama penyiar.</span></div></li>
-<li data-s="900" data-e="1080"><time>15.00 – 18.00</time><div><strong>Program Lagu Daerah</strong><span>Lagu-lagu daerah pilihan yang melestarikan budaya dan menemani sore Anda.</span></div></li>
-<li data-s="1080" data-e="1180"><time>18.00 – 19.40</time><div><strong>Lagu Religi</strong><span>Lantunan lagu religi yang menenangkan hati menjelang malam.</span></div></li>
-<li data-s="1180" data-e="1250"><time>19.40 – 20.50</time><div><strong>Lagu Pop Indonesia</strong><span>Deretan lagu pop Indonesia terpopuler untuk menemani malam Anda.</span></div></li>
-<li data-s="1250" data-e="1440"><time>20.50 – 00.00</time><div><strong>Request Malam</strong><span>Teman setia istirahat malam dengan lagu-lagu terbaik.</span></div></li>
+<li data-s="780" data-e="900"><time>13.00 – 15.00</time><div><strong>Request KBR (Kawasan Bebas Request)</strong><span>Waktunya bebas request lagu favorit Anda.</span></div></li>
+<li data-s="900" data-e="1080"><time>15.00 – 18.00</time><div><strong>Program Lagu Daerah</strong><span>Lagu-lagu daerah pilihan menemani sore Anda.</span></div></li>
+<li data-s="1080" data-e="1180"><time>18.00 – 19.40</time><div><strong>Lagu Religi</strong><span>Lantunan lagu religi yang menyejukkan hati.</span></div></li>
+<li data-s="1180" data-e="1250"><time>19.40 – 20.50</time><div><strong>Lagu Pop Indonesia</strong><span>Deretan lagu pop Indonesia pilihan.</span></div></li>
+<li data-s="1250" data-e="1440"><time>20.50 – 00.00</time><div><strong>Request Malam</strong><span>Teman setia istirahat malam dengan lagu-lagu request pilihan Anda.</span></div></li>
 </ul>
 </div></section>
 
-<section class="iklan" id="iklan"><div class="wrap"><div class="adcard">
-<svg viewBox="0 0 400 280" role="img" aria-label="Ilustrasi pasang iklan di radio"><defs><linearGradient id="ag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a4fb8"/><stop offset="1" stop-color="#e9a82e"/></linearGradient></defs><rect width="400" height="280" fill="url(#ag)"/><g transform="rotate(-8 200 140)"><rect x="95" y="50" width="210" height="150" rx="14" fill="#1b2744"/><rect x="104" y="59" width="192" height="132" rx="6" fill="#f4f6fb"/><rect x="116" y="88" width="168" height="36" rx="3" fill="#f5a623"/><text x="200" y="110" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="12" fill="#fff">IKLAN PRODUK ANDA DI SINI</text><rect x="116" y="138" width="36" height="34" rx="3" fill="#dfe5f2"/><rect x="158" y="138" width="36" height="34" rx="3" fill="#dfe5f2"/><rect x="200" y="138" width="36" height="34" rx="3" fill="#dfe5f2"/><rect x="242" y="138" width="42" height="34" rx="3" fill="#dfe5f2"/></g><rect x="38" y="92" width="36" height="64" rx="18" fill="#d5dbea" stroke="#8a95b0" stroke-width="3"/><path d="M38 110h36M38 124h36M38 138h36" stroke="#8a95b0" stroke-width="2"/><rect x="54" y="158" width="4" height="46" fill="#8a95b0"/><ellipse cx="56" cy="206" rx="18" ry="5" fill="#8a95b0"/><path d="M334 122l24-14v52l-24-14z" fill="#eef0f6"/><path d="M366 120q10 14 0 28M374 112q16 22 0 44" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
-<div><h2>Pasang Iklan Di Sini!</h2><p>Punya produk, merek, atau usaha yang ingin dikenal lebih luas? Promosikan bersama Radio Utama 97.1 FM dan jangkau pendengar di Kabupaten Kampar dan sekitarnya.</p><p>Hubungi kami lewat WhatsApp, atau datang langsung ke studio di Jl. Lintas Bangkinang–Petapahan Km. 4, No. 10, Bangkinang.</p><div class="adnums"><a class="btn" href="https://wa.me/6285264128409" target="_blank" rel="noopener">WhatsApp +62 852-6412-8409</a><a class="btn" href="https://wa.me/6285278031979" target="_blank" rel="noopener">WhatsApp +62 852-7803-1979</a></div></div>
-</div></div></section>
+<section class="req" id="request" style="padding-top:0"><div class="wrap">
+<h2>Request Lagu</h2>
+<form id="reqform">
+<label>Nama<input name="nama" required autocomplete="name"></label>
+<label>Kecamatan<input name="kec" required></label>
+<label>Judul Lagu<input name="lagu" required></label>
+<label>Salam<textarea name="salam" rows="3"></textarea></label>
+<button class="btn" type="submit">Kirim lewat WhatsApp</button>
+</form>
+</div></section>
+
+<section id="iklan" style="padding-top:0"><div class="wrap">
+<h2>Pasang Iklan</h2>
+<p>Promosikan usaha, produk, atau acara Anda kepada pendengar Radio Utama 97.1 FM di Kabupaten Kampar dan sekitarnya. Hubungi kami untuk informasi tarif, jadwal tayang, dan bentuk iklan.</p>
+<p style="display:flex;flex-wrap:wrap;gap:10px">
+<a class="btn" href="https://wa.me/6285278031979?text=Halo%20Radio%20Utama%2C%20saya%20ingin%20informasi%20pasang%20iklan." target="_blank" rel="noopener">WhatsApp +62 852-7803-1979</a>
+<a class="btn" href="https://wa.me/6285264128409?text=Halo%20Radio%20Utama%2C%20saya%20ingin%20informasi%20pasang%20iklan." target="_blank" rel="noopener">WhatsApp +62 852-6412-8409</a>
+</p>
+</div></section>
 
 <footer class="site" id="kontak"><div class="wrap">
 <div class="fgrid">
 <div class="fbrand"><img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCACgAJ8DASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD6pooooAKKKKACiisu71+CKc2tpHJfXY6xQchP95ui/jQBqVFcXdvaLvuJ4oV9XYKP1rL+w6zqPzXt8tlEf+WNn97HvIf6AVg+NrzTPAOkR6v/AGQuosZ0hd55NzKG/iLNn/JpSkoq7Lp05VJKEFds6FvFWkA4jujOfSCNpP8A0EGj/hJbc/dstTb3Fo/+Fc9rvjO70Xxp4c0iKG2GmaqjgvtO8OBwBzjHK9q6XX7fVLvSpodHvIrK+bHlzyx71XnnI78UlNO9uhUqMo8rlopbffYiPiezX/WW+oRD1e0k/wAKkh8S6PO21dQgV/7sh2H8mxXnfgTxB4+8QaxeRS6jpMtnpl79lui1uVeQAnJTH0716Tq89ha6fPeaisP2aCMySGVQQFA561NOoprmRpiMLKhU9m2m/LzLqOsihkYMp6EHINLXC+DNR0PxvYTajoSX+ktDL5TBG2fNgH7uSpGCO1dAZ9c0v/XRR6pAP44R5cwHuvRvwxVqSaujGpTlTk4TVmjaoqnp+rWepqTbS5deHjYbXQ+6nkVcpkBRRRQAUUUUAFFFFABUV1dQ2UD3FxIsUSDLMx4FF3dw2NtJc3DhIoxlmNctq15NDptx4k1OxnuIbRDLbadEMtj+8w7t3/2R70m7ajjFyait2aGNQ8Qjcxl0/TT0UfLNOPf+4v6/SuB/4WTrMSX8/hXwtBcaBpczRTymTEkhX7xUD88816F4W8V6f4w0iLUtOkDI4w6H70Td1b3rzWwv0+E/jPU9P1jcnh3WHa4tpypKRueqnH1wfwrCrN6NOyfU9PA0I81SM4c01snfvrt1tseneF/Edl4r0W31WwfMMw+6eqMOqn3BrG+LOlPrHgHVreNC8iRCZABk5Qhv5A1y/wAHZ4LN/E93bOYfDjXm+zlm+RO+4jPbpWpr/wAZvD+n7obJZdTk6Hyxtj/76PX8Aa6MPh6uLhywjds4MfiqGWYnmlJJRaavv3t+jOI13xVYeIdM8AyWF2lxrFvdQrJAnLrwobI7cgV7wWCjJr52b4jtaXj3WjeHND0yZz/rUt90n58fypJPi14wc5/tJE9lgT/CvUocO4xXcrK/meNmHGOX1OWFFStG/wCLv+B6B8EFLWHiC5ZWBn1aZuRj0/xrJ+MPi2K/1S18KxLdTWUTpcasbSMu4jByEwPzP4VzNr8XvFls2TdW0o6kPbrz+WK1NC+L1vYX817eeHLNbi6x9oubP5JJMeoPX86zq8PYyFPlir+hth+MsvniXXqJp9E++250vwOure7t/Ek9opS2fVGaJSuCEKjaMduK0fix8QZPB2mw2+m+W+q3RLRq43CONeWcj07VX+HOreFIG1L+x9SmNxqVwbt7W7wjq5HKr2I/OvNPH0eoIZtW8R20sOp61dfZ4LMEFoLONhkDHdjgfn6141eFXD0+Sasz6jASw2ZY11ab5oaaX30/4F2et6fqllq/hvSNa1+SDRdRvEXypUk2NuPQAnqCMHBzW3a6vcWE0dpq+wbziG8QYjl9Af7rfoe1eHXHh/WPiB4ysdK1QmKSONZZ7aM/u9NthjbH/wBdGGM/Ufh9BLptodPXT2gVrVYxEI25G0DAFVRqOd7rY58wwtOg48stZXbXRLpqWqKwraebw/cx2V5I0tjK222uXOTGe0bn+R/Ot2tzzQooooAKCcDJorI1+4ll8jSrZis96SGcdY4h99vy4HuaAMnU9c0795rWr3SW+iWD4iL9J5Qcbsd8HgDueat+G/H/AIb8Xl49J1GOeVPvQupR8eu08kVyHxS8L6082k6lpdpDqek6Rhn0gjG8j+L/AGuO3881zHiW88I+JfD03irQpxoWv6YA5jTEcm/ONpUdc9AR+PpXLOtKMmraL8T2MNgKVWlGV3eWl1qovomt9e+xveJPDup/DfXG8VeFbd59OuWA1HTIxkcn76D/ADj6V0HjjxzoekaVFHf2Ud7dXEYkSwnQEpkdXBztxVHXPiTcaF4M0ya4iUa7f2yP5LDHlkjl2Hp7V4Jr/iD7P5t9fzPcXU7E/MctI3+FfQ5Rk/t/3s9IfmfI5/xBUhOOFoq9ZaXX4X9Da8SeLr3WgZNRuUgs4v8AV28fyQxD0Cj/APXXC6j43hjJSxh84j+N+F/Lqa53U9Uu9Vl8y5kO0fdjB+VfwqltFfXw5KUeSkrI8Khk6qP22Lk5yZo3PijV7kn/AEoxKf4Yht/+vVJtRv3OWvbkn/roaj2ijaKOa57EMPSgrRgvuJ49W1KI5S+uB/20JrStPGWp25Am8u5XvuGD+YrG2ijaKam0RVwlCqrTgvuO+0vxTYaiypvNvcdlc459jXpnhn4iy2E9rFr1smrWts26GWVQ01sem5GPX6GvnXaK6HQfE81iVt7xmkt+gY8tH/iKzxFGliY8lZX8zx6mX1sFL2+Ak1bofWXhZfDPgzw/qHiT+2GvIL2Y3FxfyjLsSeEIHcZxj1rnb/4waj4i+2x+F4LextLKPzbjUdQYAxp6rH1JPbrXBeDPGMnh24DFUvdLusC4tWwySL6gHjNega94Kh+IHjHRtQsbOJNAa1ElxdwnH2gBuImA6Ecfr6V8Jm2XVcHJKGsXsfbcO5zhcx5pYpfvFvfZW8uvZG18KYNc1rwvc3PiW7lvoNQkL26XC4cR+vtnqB2rq9GuprS5fR72QyTRLuglb/ltF2P+8Oh/A1rQwpDEkcahEQBVUDAAHYVn69ZS3FstzacXlofNhP8Ae9V+jDiuSEeWNjbEVva1JVLWv0Rp0VX0++i1Gyhu4T8kqhh6j1B9x0qxVmIVyUviTSdFe78Q61eJbW0s32K2dgT8q5zgDnlgx/AVv67eNYaRdXCffWMhP948D9SKyNZ8C6V4g8N2+i6lEWSFF8uRDh43A+8p9etTK9vd3NKXJzr2t+XrbcLb4k+D70Yg8RacT6NKFP64rnvEvhXwNqMx8YSGCX7AfOmNtIpS4I+6rgdTnH1rzjxf4avPDU+naZ4js7KTRxdoTrcNsBK0PeOQqOvv/Otb4oLo/hfTLPw34dgW2trpvt84Vid+RhM557Z/Cqy+hLGV1RmtOpvnValleE+tYebu07bW7b/pY4TxP4jl1S9u9a1F/mc5C54RR91B9OleYXs1xrF95jK7ySMFjjQZPJ4UCtzxVemeZLRT8ifM+O7Hp/n3q34YjXRNHu/EOP8ATGk+xWJ7xttzJKP9pVIA9C+e1fd4/F08Dh3O2kVoj4nhjKquNxMYrWpUf3ef6kA8HabpOB4h1KWO7x81jYIskkXtI5O1T7DJHenf2B4Uv/3drqep6dKeFa+iSWIn3MeCo98GptTv4/CjLYwWdrea0yiS5nu082O03DIRUPDPggsWzjOMVDZ+KxdyCDxDY2U9q/BuLW2SCe3/ANpdgAYDurDn1FfLRqZzXh9Zg0luo2P0io+GsLUeDqRnNrRzT0v3S7Iw9S8N3mj6nHYXqBGkKlJUbdHKjHAdGHDLXT6r4d8G6Rqd1p0jeIJJLWVoWdZIQGKnBIG3jpV2bTJXtr7w3cyCWeyRr/TJ1ORwu8hf9mRPmx/eA96w5fHniS5kaZ7mwd3O5nfTrdmY+pJTk1vHF43MqMZYWXJKN1JeZyVcJgMmxkqePg6tOSTg0+W6fUl/s3wX/d8Rf9/YP/iap+KtE0jTLXSrnS5b7N9HLI0N2ULIqvtDAqBwSG/75rfmvr/UvCdgl6tpLfajesYDFaRQssSAIB8ijO5yf++awfGsqTeJLi3iIaDTkSwiI6ERjDH8X3n8ayyivjpY6dCvU5lDf1OjiCjlkMso4rCUXCVRu15N+6uvzZhW1jPfXMVraQPPPMwRI0GWZj0AFdN4g8IabovhtbqK9kutSgu0trvYQYAWRm2oepK7cFuhJ46Vq2WnS+HLO0tNLie51rV7YSm6iGRHC4/1cR9cZ3t2wR61n3g/4oKcf9ReEf8AkGWuirnjq5hDCUdk9X38jmp8OOlk1TM68tdOVeTe7/Qz/DGrm1kFlO2YnP7sk/cb0+hr3f4OeMG0vVP7Cu3/ANFvGzDnpHL6fRv5184iLv6V3Whak89pDcI5W4iIywPIYdD/ACNfTV8PHFUZUZfI/McXJ4TERxlL5n0T4p+L2k6DeS6Xp1vc6xqkWQ1vbKcIR13Njt7ZrkbXx74y/wCJV4z1Oa0Tw5Pc/Z5LS2OfLRsrvfvkH3r0jwTNp+t6LBrcFpBHdXyA3TogDPIBtbce/IrQ0vwto+jWD6fZWUaWrytO0TfMpcnJOD71+b1KFRTak9j9Mw2OwvsU4U73tq9dGtbdvIh0dhY6rd6eP9TMBeQemG++B/wLn/gVbdY+uf6JdaZfrwIZxC5/2JPl/ntrYrY4DH8R/vV0+17T3kYI9ly5/wDQa5rVvjL4b0nXZNJlF2/kSCKe5SLMUL+hOa6bV8HWdGU9PNlb8RGf8a8cu9A8eWGl+I9Ij8KxXMGr3MsxuVmUuoZsjAz7frWFeco25T0stw9GtJqq+3VLd+fY9H1P4heFLvVYPDXmpqlxeSCFoYoxIi5/vHpgV4b8S9W/tLxvqsu793DL9nT0CoNv8wa9J+G01zot5aaS/wAPbjSy6kS6kx3ZIUnLEjuR0z3rwzWbpri+1CZusk0rfmxr6Lhj36k6kuiPluMqMaap0Ke1+6d/u2OYnLTzySnq7E11UXlR+GPDTPjyl1C587/vqI8/8BxXO+V7Gt7QVTVtMufDrsFnlkF1YljgNMBtaPPbeuMe6gd67+I8NOtgpKCu1Z/cdXBmYUsJmlKVZ2i7xv2urGR4pglXxVrfnA+Yb+cnPXlyR+mKzPLrrrhbLxGEXULpdL1q3UQySXKt5VyFGBvIBKSADBJGDgdDTIdD0jSmFzq+q2V8ifMtlYOZGmI7M+AEX1PJ9BWWFz3B/VlOU0mlt1N8bwpmsMc8PCk5XejSumns77Gvpy7PE3hJJP8AWDToRMD12lXwD/wAj8K88ggeVI1jGWbCqB3PauxstTuLq51vxNdbQ8Fs6xhRhVllHlRovoACSB6LVPwXZIusR3Uy7oNNje9kz38sZUfi20fjXncP1v3WIxjVottnr8Z4Z08Rg8rTvUhCMX6t/wDBN2by9P8AEjHKm28L2Hbo0sa/+zTvXnqRsV3OSXYlmJ7k8k1093JJH4VmllObjWr3DE9TFF87H8Xdf++axfJHauvhmi5Up4me822cHHGKjDGQwFN+7Rio/O2v4nTfDrxDqttrml6PFchbOS55BQF1Vh8yqx5VWwMgdcVnTjPga4B/6C0P/omWrHgSL/isdIx/z8D+RqMjPgm5/wCwtD/6JlrHMKUYZvh+VWvc2yevKfD+O5nezh+bOa8o1teGZTDNLEfuuu4fUVR8oVY0791eRkDGcg/lX18VZ3PzvFv2lGUWe+fDDXdVTwXrNtpMlkl5ZyrNG1622FUb7249uhNZWoeO/G19c/Y9O8SQX92TjydFsTIF+rsMfjmqvwkig1L/AISPTry1ku7afTiXt4jh5drfdB9TmiHwjq7nd4b8HeJdK3ch5NU8r8wRX59xBTcMZJR2euh+hcFTpTwCdVK62vy2+d3f7jvvCel+LofB2st4snkluZP39uJJA7xhRnBxwOR0r0e2lE9vFKOkiBvzGa8z+H3h7xvpQ1P/AISi8eazmtWWKKS685kbn+lehaCxbRNPJ6m3j/8AQRXHQ+Bafeb5hb6xJpp/4dvkVtXO3WdFc9POkT84z/hVq81GK1kCFWZj2HaqniQCOKyu/wDn2u4mJ9ATtP8A6FWT4s1y10rWrKymgu3kvIndXii3qNpGcnt16nivNzupjYYVywCTqXW5z0YKUrS2OogmS5hDp0NfF+roYNSvoG6pPIh/BiK+r/BOt3WsQ3q3Gmy2SW8+yFnYN5yEAhsgkdc9DXzR8UtMbRfiBrNvtIR5zOnur/N/U19bwnVqWtXVpuKv69T5/iGh7sWujOY8r3pPLA7nPXNWl+ZQfWlMZPY19m4pnyvtmtjpLey1XWLeG41vw+l5CUG3U5rgWchTsWkb5XHuVJ9zWbrdjoMk9tpnhmC8vb6UgSSGXzELf3Y/lXcPViB/Wp9ak0DU5LS6uNSv0eO0gga2hs95DIgU4YsF5xVGTUxFbSWmjWT6bBKu2a4kk33My91LAAIp7hRz3Jr87xeU4jHYhxjRUI337n7LlXFWDybAwqPFzrTtpDaMX2b62I9Zkgigh0KykWaC0cy3U6H5bi5xg4PdUGVB7nce9WIlOm+D7ycDE2p3C2kfqY48O/5sYx+FZ6QLEgVQABXR/bPD5TQZbjUJwmmx7pLIWjMZZd5dvnzjDHaM+gr3MzwM6GXfVMLG7dk7durPksgzulic8/tLM52SvLXq1sjH8TR+VqVvpgPy6XapbMB080/PJ/48xH/Aah0vw9qOs+YbC1aZY8B33BVBPQZYgZPYdajLzXUst1cHdPcSNLIfVmJJ/nWtEbDUPDyaVdaimmSW901yryxu8cwZVXB2AkMu3jjnJ6V31PaYHAL2EOZxS0PGw9Whmuat42r7OM225b26h4Os5bPxtpkM8bxTRXW10cYKkA5BFU4V3eCrn/sLQ/8AomWtW38QWr+M7bWT55s7d4k8xk/eSKkYTzCvqcZxVK6bS7XQ20uxv5r6WW9S5ZjatEqKqOuOTySW/SvOxNCvWx+Gr8miWvke1gMwwuHyfH4R1E5SceXzSe5ieRT4I9kyn0qbYRTX/dnk19XZbnwcqjasev8A7O8bP4k1OX+FLRV/Ev8A/Wr3K71KO1cJsLN3x2ryf9nLTGj0bVdUZcfaJ1hQ+oQZP6t+ldDqHjB4b3WH1HSbyCKxkYRNEoczxqOWC53evOMY71+XcZ4jG3qSy5XndL5Lc+64fw6WGipf1dnb3dyj6VcTj7ohdv8Ax003QkKaJYKeot4//QRWVd3qzeCftMKSR/a7ZdiP94GTAAPv81dBBEIYI4h0RQo/AUYWVSVGLq/FZX9ep6ElZtFXWrM6hpV1ag4aSMhT6N2/XFcD8TLfUvEfgeyutOhkmIZXuIoxlyMYIx1OG6j2r0usXSh/Z+rXmmNwkhN3b/7rH5x+Dc/jXZQqulUjUSvY5sTQVelKk3a5wvwO03V7GHUXvIJ7eykK+UkqlcvzuIB7YxXMftMeGWV9O8TQIduPsdwQOnJKE/8Ajw/KvbtX1nTfD+ny6jq17BZWcIy807hVX8f6V43f/GTQ/iRf/wDCMPot9H4W1dm0+HXpkKRvedYwoI6ZHBJznHArrjj5fWvrLVtehyU8vVPCrDJ3t3PENNmEiNGcbl5H0q9tNZms6Vf+D/EFxpl9GUurSTYw7OvZh7Eciti1lju4VljOQ36H0r7inUU4qUdmfE4/Dzozu9iHZk5710uh/DzXNdsvt0MUMFsQSstxJsDD1HB496xWi+U4Fe93bQS+BJmttvknTTs29MeXXw3HPEuKyeFCOFSvVly3avZenc78iwFLGyqOq9Iq9u5w/hXwdLpMV2r22i32py/LayyXaPHGMdQuCSc+1cb4m8H6n4Wlj/tH7OfOyUaKQNu9eOo/KvTPC/hdY10m9HhuwhKLHL9sjvG8z7v3tu3BznpWL8QtCu4PFdtrN6wl02aaFMk/6sAjKkfgTXy2S8T1P7bnSdZNSTbva7cdFGNpNLvY9XG5cvqMZ8jVmkvR9XornNWHw31+/t4JzFb2q3BxCtzKEaQ4zwOvQZrobTwf/ZukNozWWlDxBebl826uFJCEnHlryc4HXA710HxLvL2O+0ddNQyz2pe/2KCcquB0HXqa4jxBBrOhavpniHVHJvLtvtRXGPL2sPk/75xx2rowebZjnlKnOrWjT5uZxgr83NG9k9dVZXdzKth8PgZyjCDlayb6We79Tntd8OXvhy7+xahGiS7Qw2OGBX14/rWb5Q9K6vxrpV/bazJfXZEsWoMZ7eYHIdDyB7YBAxWB5ZHpX6XlGKlicHTrTkpSa1a2v1PmcbanXlCKaSel+xT8sVQmJubgJEC7EhEVerE9P1q3qt4tvH5KEeY3p/CK6P4ZaZa6ZBqHj/XYnbRfD6+aqAc3FxwERfXBI/EiujF4mOHpOpI7ctwkq8l5n0j4B8Nf8Ip4Q07SSB5sUQaY+sjfM36mvFLvwx4pn8ayobO7a9a7Li42nbjdkNu6bcf4V20Hxl1HwtoX9sfEvR7fw9FeXMcWn29rJ58zxsNzO654CjGe/tXpWjazpviHTYNT0q8hvLKdd0c0LZVh/ntXxmGx86Epzsm5dz67G5XDExhFyaUXfQp6sPtN7pOnDBzJ9okA6bYxkf8AjxWtqsXRf+JhqV7q3WMn7Nbn1RT8zD6tn8hW1XCeoFZWv2krRRX9opa7sm8xFH/LRf4k/EfqBWrRQB4r8avCEniebw940tNLuvE+m6e3+l6EszATxnOJEUH76nqO447Vh/Dj4NX/AIogj1TxAdY8P6NDrL6lY+GmceWi5BQkEZTnPHp6V7QxHhvUC540y8fJPa3lPf2Vv0P1rA+J/jLxf4ejhs/B3hGfW7y5idxclgILfaOjDIJb0HGffpQNGZ8avhdF4609L2wMUOu2ykQbiFF0vJMZ9+pB7fQ18uwXl3oF9LbXEEkTxuUmgkG1lYdcjsa9G8JWt98U/iH4bluPE2q6rqFlnU9VkIa2i0wK2BaxxjGGLcMe4/GvVfjP8M/C3igW93dajaaJrty4t7W5lYKt0+CRG4/i6cHqP0r2MtzN0P3dT4fyPPxmAhXTujw6yu4L+LzYHDDuO6n3rp9D8Z6ho9hLprRx3lhKrKYJSRtB67SORmvNfEfhbxL8PtT+z6raTWcuSI5l5imH+y3Rh7dfap9P8ZrgJewnP/PSP/CvfxWFweZ0fZ4iKnHf5912Z8hVy3F4KbqYR/52/U9X074n6jpkaW8On2htI1CxxFnJQDoNxJJrE8S+KdQ8UzpJeFUjjz5cMfCpnqfc+9c9ba7pl0Mx3sQPo52n9auCaNxlZYiPZga48HwvlOExH1uhQSqd+v49fM83E5lmM6fsK0ny9rHTaH4/vdIMTzWdvfTQxeTFPKSJEjznbkdRU978Q31YAatoOm36oSYg24eWT19c1yElzbxDMlxCg93FZ134n0y3HyzGZh2jXP69Kzq8J5ROs8Q6K5+6bVvSz0+RtQzLMpRVKDbXp/mjc1bVbjWJ1lnCIkaCOKGMYSJB0VRXPaprMViDHFtkn9Oy/X/CsXUPFVzd5SHFvGfT7x/Gu0+HHwQ17xtJFe6gsmlaSx3edKuJZx/sKf8A0I8fWvU9ph8DRUIWjFbI7sLk9atP2uJ1b/rUyPAXgbVviLrv2W3LpbId93eMPlhT+rHsP6V9G6bongj4h/DO98J6BepLpADWTvDxJFKjZ3EHnduAbJ61zvxPsPFvws8J6fc/DKG1g0zTiz6hbG3EssoP/LRieWA5zjnv0FeYReJPHOh63a/EjQPCaPb36g6k+iyGex1FO7NGMtFIDnOeh/HPyWPx0sTO+yWyPssLhI0I6bnbPo/xX0SNNB1Hwjo/jNreGS10zXZpEVreN12nzA3J4xn1x1NeieFfDLeAfAuj+DLGcS3zRmN5lGACxLSyAegLHH4V09tr8MmgW+sXVtcWSzQpL9nnXEqFhwhH97Jxik0Wwn8yXU79cXlyAAmciCPsg/mfeuE6jQs7SKxtYraBdscShFHsKmoooAKKKKAGTwRXULwzIskbgqysMgj0rChnl8Nyra3rtJpzHEF05yYfRJD6ejfga6CmywxzxtFKiujjDKwyCKAOR8C/D6w8C3GvamL2S8u9ZvXvJ7qfAYJ1VMjjC5PPvXz78Sdem+IfibTfGEtwYPC2na9b6VpxY4SbDF55/p8gAPp9K+lGsb3QlZbNGvtNIO60Y5kiHohP3h/sn8K4jx98LdF+KPhXTNB0W8g0e0069Fw9vDAF2g5Drs42t8xI96BoX4balqXxXj1/Wtet4JvCV7ceRpOn3ECsTGmQZSTz8x/XOK8x8ceBvg4/iCbStK8ZpoWpLJ5bwurTWqSdNpfGFOf9rivfPEif8Id8OtSXQbbYdM0yQWkMY+6UjO3Hr0zXgWnX+g+F/gXoVpfaMmv6b4mcjVJ7W6RbtLmR8qFBBJIxjtjHvWtLEVKTvCViXBS3Rk6p+zP46tPnsDpmqwnlWguNhYdjhgP51gy/BH4jQnafCt22P7kkbD9Gr6W+JESeE/glrNtZPPGllpH2eFpH/eKNoRcsP4unNeVfBLV9R+I3iTSbC81nVdO0/wANaVA8ViszxvqbnhppDn5k3DpzkY9TXoRznELR2Zk8PBnDWfwF+I96wH/CONAP709xEoH/AI9XQ6f+zjfWt7Z2/ijxVo2jyXj7IbdZPMmmPooO0E/TNenfHW6uNI8UfDjVYriaKGPW1t5lVyFdXx94Dg9D1qt+1J4Rh1jwdZeISsofQrpJJnhOJBbuQrlT6g7WH0qZ5viJLR2BYeHYf8NPBHw60nxjq3h61066u9e0RYpJbjU1Dbw4yHiXpgcc4zzWT8dbLUbf4meFb208Sz6F59ncR2ty8u23guY/nG9TxtdTtP4elcpp2r+JvAnxg8J3+vk6haX9uNNTWogSupWr4MTP/wBNEJXPsB9a9q+Lvw0PxL03SLVJLaKSw1CO6ZrhN6tGMh0298jHFedOpKo7zd2bKKjojJ+EHxt034jw/wBkal9ns/EEKkPbq2YrtRwZISfvKcHjt7itvw/4D0b4batrOs6fe3NppuolZDpgINvFN3aNeu5uBgf4Y07hdDsNRgOm6PaXOrW8P2eEW8KhoI/7pfHyL7fpV+y0eWS4W/1WVbi6XmNF/wBVB/ujuf8AaPNSBDY2Vxqt2mp6lGYlj5trU/8ALP8A22/2/wCVblFFABRRRQAUUUUAFFFFABWff6HaX8gnIeC5UYW4gbZIPxHUexzWhRQBi41zTwVZYNWg6ZyIpce4+6f0riU+HXwwj16LWrrwzHpeoxSidfNR4oxIDkNgHyyc16hSMoYYYAg9jQBynj/QLX4j+CtT8OW2sQ2wv0VDcR4k2gMG6ZGemOvesAfCm8074g+GvFWkalbwQ6Zpi6VeW7xnN1EoIBGDgHoefQV3c/h7Sbli0unWrMe/lgH8xUP/AAimj5yLTb/uyOP60AYXxQ+HyfEXSNPsW1E6c9lfRXyTiMOcpnjGR1z1ra1+fQdQ0q60rV7q1a2u4mgmiMgyysMEY65p48KaL/FYo/8AvszfzNXLXSrCy/49rK3h90jANAGBozWGlaVZaP4f0e7ubWxjEduZQVSNQMD55OT+tXzpmqal/wAhK9FtCetvZkjPs0h5P4YraooAr2Wn2unQiG0gSGPrhR1PqfU1YoooAKKKKACiiigD/9k=" alt="Logo Radio Utama 97.1 FM"><h3 style="margin-top:12px">Radio Utama 97.1 FM</h3><p style="margin:0">Radio siaran swasta dari Bangkinang, Kabupaten Kampar, Riau. Suara informasi, hiburan, dan kebanggaan masyarakat Kampar.</p>
 <div class="social">
-<a href="https://www.instagram.com/pt_radio_media_utama_97.1fm" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+<a href="https://www.instagram.com/radioutama97.1fm" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
 <a href="https://www.facebook.com/radioutama.bangkinang" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8z"/></svg></a>
 <a href="https://www.tiktok.com/@radio.utama.97.1fm" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.3 1.8 3.9 4 4v3.2a7 7 0 0 1-4-1.3V15a6 6 0 1 1-6-6c.3 0 .7 0 1 .1v3.3a2.7 2.7 0 1 0 1.8 2.6V3H16z"/></svg></a>
 </div></div>
-<div><h3>Menu</h3><ul class="links"><li><a href="#siaran">Siaran langsung</a></li><li><a href="#sambutan">Kata sambutan</a></li><li><a href="#tentang">Tentang kami</a></li><li><a href="#jadwal">Jadwal siaran</a></li><li><a href="#iklan">Pasang iklan</a></li></ul></div>
 <div><h3>Alamat studio</h3><p style="margin:0">Jl. Lintas Bangkinang–Petapahan Km. 4, No. 10, Domo, Pasir Sialang, Bangkinang, Kabupaten Kampar, Provinsi Riau, Indonesia</p></div>
-<div><h3>Kontak</h3><ul class="links"><li>WhatsApp: <a href="https://wa.me/6285264128409">+62 852-6412-8409</a></li><li>Contact person: <a href="tel:+6282379966386">+62 823-7996-6386</a></li><li><a href="mailto:ptradiomediautama97.1fm@gmail.com">ptradiomediautama97.1fm@gmail.com</a></li></ul><a class="btn" href="https://wa.me/6285264128409" target="_blank" rel="noopener">Request lagu via WhatsApp</a></div>
+<div><h3>Kontak</h3>
+<ul class="links">
+<li><b>Request Lagu (WhatsApp)</b><br><a href="https://wa.me/6285264128409" target="_blank" rel="noopener">+62 852-6412-8409</a></li>
+<li><b>Nomor Biasa (telepon)</b><br><a href="tel:+6282379966386">+62 823-7996-6386</a></li>
+<li><b>Pasang Iklan (WhatsApp)</b><br><a href="https://wa.me/6285278031979" target="_blank" rel="noopener">+62 852-7803-1979</a><br><a href="https://wa.me/6285264128409" target="_blank" rel="noopener">+62 852-6412-8409</a></li>
+<li><a href="mailto:ptradiomediautama97.1fm@gmail.com">ptradiomediautama97.1fm@gmail.com</a></li>
+</ul><a class="btn" href="https://wa.me/6285264128409" target="_blank" rel="noopener">Request lagu via WhatsApp</a></div>
 </div>
+<div class="map"><h3>Lokasi studio</h3>
+<iframe title="Peta lokasi studio Radio Utama" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=0.377838,101.030078&z=17&output=embed"></iframe>
+<a href="https://maps.app.goo.gl/qGtZNEiDo3oJxdUx6" target="_blank" rel="noopener">Buka di Google Maps</a></div>
 <p class="copy">© 2026 Radio Utama 97.1 FM, Bangkinang, Kampar, Riau</p>
 </div></footer>
 <a class="totop" id="totop" href="#siaran" aria-label="Kembali ke atas">↑</a>
 
+<div class="dock" role="region" aria-label="Pemutar radio">
+<div class="pill" data-open="0">
+<button id="pbtn" type="button" aria-label="Putar radio"><svg class="ic-p" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="ic-x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button>
+<div class="ptxt"><small id="pstat">Live streaming</small><b>Radio Online 97.1 FM</b></div>
+<span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+<label class="vol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg><input id="pvol" type="range" min="0" max="1" step="0.05" value="0.8" aria-label="Volume"></label>
+</div>
+<div class="tools"><span>Sleep timer:</span>
+<button type="button" data-min="15" aria-pressed="false">15 mnt</button><button type="button" data-min="30" aria-pressed="false">30 mnt</button><button type="button" data-min="60" aria-pressed="false">60 mnt</button>
+<a id="share" href="https://wa.me/" target="_blank" rel="noopener">Bagikan ke WhatsApp</a><span id="sleft" role="status"></span></div>
+</div>
 <script>
 (function(){
+function tick(){
 try{
 var p=new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Jakarta",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date());
-var h=+p.find(function(x){return x.type==="hour"}).value%24,m=+p.find(function(x){return x.type==="minute"}).value,t=h*60+m;
-var items=document.querySelectorAll("#sched li");
-for(var i=0;i<items.length;i++){var s=+items[i].dataset.s,e=+items[i].dataset.e;if(t>=s&&t<e){items[i].classList.add("now");break}}
-}catch(err){}
+var h=+p.find(function(x){return x.type==="hour"}).value%24,m=+p.find(function(x){return x.type==="minute"}).value,t=h*60+m,cur=null;
+document.querySelectorAll("#sched li").forEach(function(li){var on=t>=+li.dataset.s&&t<+li.dataset.e;li.classList.toggle("now",on);if(on)cur=li});
+document.getElementById("oalabel").textContent=cur&&cur.dataset.off?"Saat ini tidak mengudara":"Sedang mengudara (On Air Now)";
+document.querySelector(".onair").classList.toggle("off",!cur||!!cur.dataset.off);
+document.getElementById("oaname").textContent=cur?cur.querySelector("strong").textContent:"Belum ada program terjadwal";
+document.getElementById("oatime").textContent=cur?cur.querySelector("time").textContent+" WIB":"Berikutnya: Tausiyah Pagi, 06.00 WIB";
+}catch(err){document.getElementById("oaname").textContent="Lihat jadwal siaran di bawah"}
+}
+function jam(){
+var d=new Date(Date.now()+7*3600000),z=function(n){return String(n).padStart(2,"0")};
+document.getElementById("jam").textContent=z(d.getUTCHours())+"."+z(d.getUTCMinutes())+"."+z(d.getUTCSeconds())+" WIB";
+}
+jam();setInterval(jam,1000);
+tick();setInterval(tick,15000);
+document.addEventListener("visibilitychange",tick);
 })();
 </script>
 <script>
@@ -274,6 +363,61 @@ var mb=document.getElementById("menubtn"),nv=document.getElementById("nav");
 mb.addEventListener("click",function(){var o=nv.classList.toggle("open");mb.setAttribute("aria-expanded",String(o))});
 nv.addEventListener("click",function(e){if(e.target.tagName==="A"){nv.classList.remove("open");mb.setAttribute("aria-expanded","false")}});
 var tt=document.getElementById("totop");window.addEventListener("scroll",function(){tt.classList.toggle("show",window.scrollY>500)});
+var end=0,tb=document.querySelectorAll(".tools button"),left=document.getElementById("sleft");
+function mark(min){tb.forEach(function(x){x.setAttribute("aria-pressed",String(+x.dataset.min===min))})}
+function check(){
+if(!end)return;
+var r=end-Date.now();
+if(r>0){left.textContent="Siaran berhenti dalam "+Math.ceil(r/60000)+" menit";return}
+end=0;mark(0);left.textContent="Sleep timer selesai, siaran dihentikan";
+if(a.getAttribute("src"))b.click();
+}
+tb.forEach(function(x){x.addEventListener("click",function(){
+if(x.getAttribute("aria-pressed")==="true"){end=0;mark(0);left.textContent="";return}
+end=Date.now()+x.dataset.min*60000;mark(+x.dataset.min);check()})});
+setInterval(check,1000);a.addEventListener("timeupdate",check);
+document.getElementById("share").href="https://wa.me/?text="+encodeURIComponent("Dengarkan Radio Utama 97.1 FM Bangkinang secara online: "+(location.protocol.indexOf("http")===0?location.href.split("#")[0]:"https://fastcast4u.com/player/radioutama/"));
+document.getElementById("reqform").addEventListener("submit",function(e){
+e.preventDefault();var f=e.target.elements;
+var msg="Request Lagu Radio Utama 97.1 FM\nNama: "+f.nama.value+"\nKecamatan: "+f.kec.value+"\nJudul Lagu: "+f.lagu.value+"\nSalam: "+(f.salam.value||"-");
+var url="https://wa.me/6285264128409?text="+encodeURIComponent(msg);
+var w=window.open(url,"_blank");if(w)w.opener=null;else location.href=url});
+})();
+</script>
+<div class="isle" id="isle">
+<button type="button" id="ishead" aria-expanded="false"><span id="isname">Radio Utama</span></button>
+<div><span id="istime"></span><button type="button" id="isplay">Putar</button></div>
+</div>
+<script>
+(function(){
+var el=document.getElementById("isle"),head=document.getElementById("ishead"),play=document.getElementById("isplay"),pb=document.getElementById("pbtn");
+function g(id){return document.getElementById(id).textContent}
+function sync(){
+document.getElementById("isname").textContent=g("oaname");
+document.getElementById("istime").textContent=g("jam");
+play.textContent=document.querySelector(".pill").dataset.open==="1"?"Jeda":"Putar";
+}
+function close(){el.classList.remove("open");head.setAttribute("aria-expanded","false")}
+head.addEventListener("click",function(){sync();head.setAttribute("aria-expanded",String(el.classList.toggle("open")))});
+play.addEventListener("click",function(){pb.click();sync()});
+window.addEventListener("scroll",function(){var on=window.scrollY>300;el.classList.toggle("show",on);if(!on)close()});
+setInterval(sync,1000);sync();
+})();
+</script>
+<script>
+(function(){
+if(!("mediaSession" in navigator))return;
+var a=document.getElementById("aud"),pb=document.getElementById("pbtn"),logo=document.querySelector(".herologo").src;
+function info(){
+navigator.mediaSession.metadata=new MediaMetadata({title:document.getElementById("oaname").textContent,artist:"Radio Utama 97.1 FM",album:"Bangkinang, Kampar",artwork:[{src:logo,sizes:"159x160",type:"image/jpeg"}]});
+}
+a.addEventListener("playing",function(){info();navigator.mediaSession.playbackState="playing"});
+a.addEventListener("pause",function(){navigator.mediaSession.playbackState="paused"});
+setInterval(function(){if(!a.paused)info()},30000);
+try{
+navigator.mediaSession.setActionHandler("play",function(){if(a.paused)pb.click()});
+navigator.mediaSession.setActionHandler("pause",function(){if(!a.paused)pb.click()});
+}catch(err){}
 })();
 </script>
 </body>
